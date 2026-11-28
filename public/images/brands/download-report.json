@@ -1,0 +1,216 @@
+{
+  "note": "Simple Icons package marks; verify brand usage permissions and official brand guidelines before publication.",
+  "totalBrands": 49,
+  "downloadedCount": 10,
+  "missingCount": 39,
+  "downloaded": [
+    {
+      "name": "3M",
+      "file": "3m.svg",
+      "source": "simple-icons:3m"
+    },
+    {
+      "name": "Schneider Electric",
+      "file": "schneider-electric.svg",
+      "source": "simple-icons:schneiderelectric"
+    },
+    {
+      "name": "ABB",
+      "file": "abb.svg",
+      "source": "simple-icons:abb"
+    },
+    {
+      "name": "SIEMENS",
+      "file": "siemens.svg",
+      "source": "simple-icons:siemens"
+    },
+    {
+      "name": "Panasonic",
+      "file": "panasonic.svg",
+      "source": "simple-icons:panasonic"
+    },
+    {
+      "name": "HAVELLS",
+      "file": "havells.svg",
+      "source": "simple-icons:havells"
+    },
+    {
+      "name": "Mitsubishi Electric",
+      "file": "mitsubishi-electric.svg",
+      "source": "simple-icons:mitsubishi"
+    },
+    {
+      "name": "DELTA",
+      "file": "delta.svg",
+      "source": "simple-icons:delta"
+    },
+    {
+      "name": "BOSCH",
+      "file": "bosch.svg",
+      "source": "simple-icons:bosch"
+    },
+    {
+      "name": "MikroTik",
+      "file": "mikrotik.svg",
+      "source": "simple-icons:mikrotik"
+    }
+  ],
+  "missing": [
+    {
+      "name": "MSA",
+      "expectedFile": "msa.svg"
+    },
+    {
+      "name": "PORTWEST",
+      "expectedFile": "portwest.svg"
+    },
+    {
+      "name": "DUPONT",
+      "expectedFile": "dupont.svg"
+    },
+    {
+      "name": "DELTAPLUS",
+      "expectedFile": "deltaplus.svg"
+    },
+    {
+      "name": "JSP",
+      "expectedFile": "jsp.svg"
+    },
+    {
+      "name": "Dräger",
+      "expectedFile": "drager.svg"
+    },
+    {
+      "name": "Ansell",
+      "expectedFile": "ansell.svg"
+    },
+    {
+      "name": "uvex",
+      "expectedFile": "uvex.svg"
+    },
+    {
+      "name": "MICROGARD",
+      "expectedFile": "microgard.svg"
+    },
+    {
+      "name": "BAYMRO",
+      "expectedFile": "baymro.svg"
+    },
+    {
+      "name": "Lakeland",
+      "expectedFile": "lakeland.svg"
+    },
+    {
+      "name": "New Pig",
+      "expectedFile": "new-pig.svg"
+    },
+    {
+      "name": "WELDAS",
+      "expectedFile": "weldas.svg"
+    },
+    {
+      "name": "Honeywell",
+      "expectedFile": "honeywell.svg"
+    },
+    {
+      "name": "BLUE EAGLE",
+      "expectedFile": "blue-eagle.svg"
+    },
+    {
+      "name": "BW Technologies",
+      "expectedFile": "bw-technologies.svg"
+    },
+    {
+      "name": "BRADY",
+      "expectedFile": "brady.svg"
+    },
+    {
+      "name": "AMMEX",
+      "expectedFile": "ammex.svg"
+    },
+    {
+      "name": "Bullard",
+      "expectedFile": "bullard.svg"
+    },
+    {
+      "name": "Kimberly-Clark",
+      "expectedFile": "kimberly-clark.svg"
+    },
+    {
+      "name": "MOLDEX",
+      "expectedFile": "moldex.svg"
+    },
+    {
+      "name": "Master Lock",
+      "expectedFile": "master-lock.svg"
+    },
+    {
+      "name": "Medicom",
+      "expectedFile": "medicom.svg"
+    },
+    {
+      "name": "Spasciani",
+      "expectedFile": "spasciani.svg"
+    },
+    {
+      "name": "Kabelmetal Indonesia",
+      "expectedFile": "kabelmetal-indonesia.svg"
+    },
+    {
+      "name": "Kabelindo",
+      "expectedFile": "kabelindo.svg"
+    },
+    {
+      "name": "SUPREME",
+      "expectedFile": "supreme.svg"
+    },
+    {
+      "name": "JEMBO",
+      "expectedFile": "jembo.svg"
+    },
+    {
+      "name": "Legrand",
+      "expectedFile": "legrand.svg"
+    },
+    {
+      "name": "PHILIPS",
+      "expectedFile": "philips.svg"
+    },
+    {
+      "name": "OSRAM",
+      "expectedFile": "osram.svg"
+    },
+    {
+      "name": "EATON",
+      "expectedFile": "eaton.svg"
+    },
+    {
+      "name": "PRYSMIAN",
+      "expectedFile": "prysmian.svg"
+    },
+    {
+      "name": "Nexans",
+      "expectedFile": "nexans.svg"
+    },
+    {
+      "name": "TRIDONIC",
+      "expectedFile": "tridonic.svg"
+    },
+    {
+      "name": "APC",
+      "expectedFile": "apc.svg"
+    },
+    {
+      "name": "ide",
+      "expectedFile": "ide.svg"
+    },
+    {
+      "name": "Autonics",
+      "expectedFile": "autonics.svg"
+    },
+    {
+      "name": "Weidmüller",
+      "expectedFile": "weidmuller.svg"
+    }
+  ]
+}
