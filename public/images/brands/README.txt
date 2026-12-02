@@ -5,13 +5,22 @@ Logo utama perusahaan: bintang-mitra-safindo.png (sudah tersedia).
 App.jsx memanggil logo brand dari folder ini menggunakan pola:
 /images/brands/nama-file.svg
 
-Tambahkan file logo resmi dengan nama persis seperti daftar di brand-assets-manifest.json.
-Format yang direkomendasikan: SVG; PNG transparan juga bisa digunakan jika ekstensi dan nama file pada App.jsx disesuaikan.
+Seluruh 49 brand pada section "Nama-nama brand" kini memiliki file SVG lokal:
 
-Catatan: ZIP ini belum berisi file logo resmi untuk seluruh 49 brand. Jika suatu file belum tersedia, website menampilkan nama brand sebagai fallback, bukan mengambil gambar dari CDN. Pastikan sumber dan izin penggunaan logo diperiksa sebelum publikasi.
+- 9 brand memakai brand mark dari paket Simple Icons (3M, ABB, BOSCH, HAVELLS,
+  MikroTik, Mitsubishi Electric, Panasonic, Schneider Electric, SIEMENS).
+- 40 brand lainnya memakai wordmark tipografi SVG yang dibuat otomatis oleh
+  scripts/download-brand-logos.mjs, sehingga tidak ada lagi tile kosong.
 
+Catatan: wordmark dibuat sebagai identifikasi nama merek, bukan logo resmi.
+Ganti file SVG apa pun dengan logo resmi dari brand guidelines bila tersedia,
+selama nama file tetap sama dengan daftar di brand-assets-manifest.json.
 
-AUTO-DOWNLOAD SCRIPT
+REGENERATE ASSETS
 Run from the project root: npm install && npm run download:brand-logos
-This script generates local SVGs for brands found in the Simple Icons package and writes download-report.json.
-It does not invent missing logos. Brands absent from the package remain listed as missing and need official assets supplied separately.
+The script rewrites all SVG files, brand-assets-manifest.json, and
+download-report.json. It never downloads logos from a CDN.
+
+Untuk menambah brand baru: tambahkan entri { name, file, slug?, color } pada
+array `brands` di scripts/download-brand-logos.mjs, jalankan ulang script, lalu
+tambahkan pasangan [name, file] di brandGroups pada src/App.jsx.

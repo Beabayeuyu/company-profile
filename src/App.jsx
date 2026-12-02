@@ -48,13 +48,10 @@ const brandLogoPath = (fileName) => `/images/brands/${fileName}`;
 
 function BrandTile({ name, fileName }) {
   const [logoFailed, setLogoFailed] = useState(false);
-  return <div className="brand-tile" title={name}>
-    <div className={`brand-logo-box${logoFailed ? ' wordmark-mode' : ''}`}>
-      {!logoFailed
-        ? <img src={brandLogoPath(fileName)} alt={`Logo ${name}`} loading="lazy" onError={() => setLogoFailed(true)} />
-        : <span className="brand-wordmark" aria-label={`Logo ${name} belum tersedia`}>{name}</span>}
-    </div>
-    <span className="brand-tile-name">{name}</span>
+  return <div className={`brand-tile${logoFailed ? ' wordmark-mode' : ''}`} title={name}>
+    {!logoFailed
+      ? <span className="brand-logo-box"><img className="brand-mark" src={brandLogoPath(fileName)} alt={`Logo ${name}`} onError={() => setLogoFailed(true)} /></span>
+      : <span className="brand-wordmark" aria-label={`Logo ${name} belum tersedia`}>{name}</span>}
   </div>;
 }
 
@@ -175,7 +172,7 @@ function App() {
             <div className="brand-group-heading"><span></span><h3>{group.title}</h3><small>{group.brands.length} brand</small></div>
             <div className="brand-cloud">{group.brands.map(([name, fileName]) => <BrandTile key={name} name={name} fileName={fileName} />)}</div>
           </div>)}
-          <p className="brand-note">Nama dan logo ditampilkan sebagai identifikasi merek yang tercantum dalam materi company profile. Penampilannya bukan klaim status distributor resmi, afiliasi, atau kemitraan eksklusif. Jika file logo suatu brand belum tersedia di folder aset lokal, nama brand ditampilkan sebagai fallback hingga file logonya ditambahkan.</p>
+          <p className="brand-note">Nama dan logo ditampilkan sebagai identifikasi merek yang tercantum dalam materi company profile. Sebagian logo ditampilkan sebagai wordmark tipografi lokal, bukan file logo resmi. Penampilannya bukan klaim status distributor resmi, afiliasi, atau kemitraan eksklusif.</p>
         </div>
       </section>
 

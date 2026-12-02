@@ -1,13 +1,154 @@
 {
-  "note": "Simple Icons package marks; verify brand usage permissions and official brand guidelines before publication.",
+  "note": "Simple Icons marks are used where available; all other brands use a locally generated typographic wordmark. Verify brand usage permissions and official brand guidelines before publication.",
   "totalBrands": 49,
-  "downloadedCount": 10,
-  "missingCount": 39,
-  "downloaded": [
+  "builtCount": 49,
+  "simpleIconsCount": 9,
+  "wordmarkCount": 40,
+  "assets": [
     {
       "name": "3M",
       "file": "3m.svg",
       "source": "simple-icons:3m"
+    },
+    {
+      "name": "MSA",
+      "file": "msa.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "PORTWEST",
+      "file": "portwest.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "DUPONT",
+      "file": "dupont.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "DELTAPLUS",
+      "file": "deltaplus.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "JSP",
+      "file": "jsp.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Dräger",
+      "file": "drager.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Ansell",
+      "file": "ansell.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "uvex",
+      "file": "uvex.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "MICROGARD",
+      "file": "microgard.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "BAYMRO",
+      "file": "baymro.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Lakeland",
+      "file": "lakeland.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "New Pig",
+      "file": "new-pig.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "WELDAS",
+      "file": "weldas.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Honeywell",
+      "file": "honeywell.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "BLUE EAGLE",
+      "file": "blue-eagle.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "BW Technologies",
+      "file": "bw-technologies.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "BRADY",
+      "file": "brady.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "AMMEX",
+      "file": "ammex.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Bullard",
+      "file": "bullard.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Kimberly-Clark",
+      "file": "kimberly-clark.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "MOLDEX",
+      "file": "moldex.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Master Lock",
+      "file": "master-lock.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Medicom",
+      "file": "medicom.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Spasciani",
+      "file": "spasciani.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Kabelmetal Indonesia",
+      "file": "kabelmetal-indonesia.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Kabelindo",
+      "file": "kabelindo.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "SUPREME",
+      "file": "supreme.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "JEMBO",
+      "file": "jembo.svg",
+      "source": "local:wordmark"
     },
     {
       "name": "Schneider Electric",
@@ -20,14 +161,34 @@
       "source": "simple-icons:abb"
     },
     {
+      "name": "Legrand",
+      "file": "legrand.svg",
+      "source": "local:wordmark"
+    },
+    {
       "name": "SIEMENS",
       "file": "siemens.svg",
       "source": "simple-icons:siemens"
     },
     {
+      "name": "PHILIPS",
+      "file": "philips.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "OSRAM",
+      "file": "osram.svg",
+      "source": "local:wordmark"
+    },
+    {
       "name": "Panasonic",
       "file": "panasonic.svg",
       "source": "simple-icons:panasonic"
+    },
+    {
+      "name": "EATON",
+      "file": "eaton.svg",
+      "source": "local:wordmark"
     },
     {
       "name": "HAVELLS",
@@ -42,7 +203,22 @@
     {
       "name": "DELTA",
       "file": "delta.svg",
-      "source": "simple-icons:delta"
+      "source": "local:wordmark"
+    },
+    {
+      "name": "PRYSMIAN",
+      "file": "prysmian.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "Nexans",
+      "file": "nexans.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "TRIDONIC",
+      "file": "tridonic.svg",
+      "source": "local:wordmark"
     },
     {
       "name": "BOSCH",
@@ -50,167 +226,29 @@
       "source": "simple-icons:bosch"
     },
     {
-      "name": "MikroTik",
-      "file": "mikrotik.svg",
-      "source": "simple-icons:mikrotik"
-    }
-  ],
-  "missing": [
-    {
-      "name": "MSA",
-      "expectedFile": "msa.svg"
-    },
-    {
-      "name": "PORTWEST",
-      "expectedFile": "portwest.svg"
-    },
-    {
-      "name": "DUPONT",
-      "expectedFile": "dupont.svg"
-    },
-    {
-      "name": "DELTAPLUS",
-      "expectedFile": "deltaplus.svg"
-    },
-    {
-      "name": "JSP",
-      "expectedFile": "jsp.svg"
-    },
-    {
-      "name": "Dräger",
-      "expectedFile": "drager.svg"
-    },
-    {
-      "name": "Ansell",
-      "expectedFile": "ansell.svg"
-    },
-    {
-      "name": "uvex",
-      "expectedFile": "uvex.svg"
-    },
-    {
-      "name": "MICROGARD",
-      "expectedFile": "microgard.svg"
-    },
-    {
-      "name": "BAYMRO",
-      "expectedFile": "baymro.svg"
-    },
-    {
-      "name": "Lakeland",
-      "expectedFile": "lakeland.svg"
-    },
-    {
-      "name": "New Pig",
-      "expectedFile": "new-pig.svg"
-    },
-    {
-      "name": "WELDAS",
-      "expectedFile": "weldas.svg"
-    },
-    {
-      "name": "Honeywell",
-      "expectedFile": "honeywell.svg"
-    },
-    {
-      "name": "BLUE EAGLE",
-      "expectedFile": "blue-eagle.svg"
-    },
-    {
-      "name": "BW Technologies",
-      "expectedFile": "bw-technologies.svg"
-    },
-    {
-      "name": "BRADY",
-      "expectedFile": "brady.svg"
-    },
-    {
-      "name": "AMMEX",
-      "expectedFile": "ammex.svg"
-    },
-    {
-      "name": "Bullard",
-      "expectedFile": "bullard.svg"
-    },
-    {
-      "name": "Kimberly-Clark",
-      "expectedFile": "kimberly-clark.svg"
-    },
-    {
-      "name": "MOLDEX",
-      "expectedFile": "moldex.svg"
-    },
-    {
-      "name": "Master Lock",
-      "expectedFile": "master-lock.svg"
-    },
-    {
-      "name": "Medicom",
-      "expectedFile": "medicom.svg"
-    },
-    {
-      "name": "Spasciani",
-      "expectedFile": "spasciani.svg"
-    },
-    {
-      "name": "Kabelmetal Indonesia",
-      "expectedFile": "kabelmetal-indonesia.svg"
-    },
-    {
-      "name": "Kabelindo",
-      "expectedFile": "kabelindo.svg"
-    },
-    {
-      "name": "SUPREME",
-      "expectedFile": "supreme.svg"
-    },
-    {
-      "name": "JEMBO",
-      "expectedFile": "jembo.svg"
-    },
-    {
-      "name": "Legrand",
-      "expectedFile": "legrand.svg"
-    },
-    {
-      "name": "PHILIPS",
-      "expectedFile": "philips.svg"
-    },
-    {
-      "name": "OSRAM",
-      "expectedFile": "osram.svg"
-    },
-    {
-      "name": "EATON",
-      "expectedFile": "eaton.svg"
-    },
-    {
-      "name": "PRYSMIAN",
-      "expectedFile": "prysmian.svg"
-    },
-    {
-      "name": "Nexans",
-      "expectedFile": "nexans.svg"
-    },
-    {
-      "name": "TRIDONIC",
-      "expectedFile": "tridonic.svg"
-    },
-    {
       "name": "APC",
-      "expectedFile": "apc.svg"
+      "file": "apc.svg",
+      "source": "local:wordmark"
     },
     {
       "name": "ide",
-      "expectedFile": "ide.svg"
+      "file": "ide.svg",
+      "source": "local:wordmark"
+    },
+    {
+      "name": "MikroTik",
+      "file": "mikrotik.svg",
+      "source": "simple-icons:mikrotik"
     },
     {
       "name": "Autonics",
-      "expectedFile": "autonics.svg"
+      "file": "autonics.svg",
+      "source": "local:wordmark"
     },
     {
       "name": "Weidmüller",
-      "expectedFile": "weidmuller.svg"
+      "file": "weidmuller.svg",
+      "source": "local:wordmark"
     }
   ]
 }
